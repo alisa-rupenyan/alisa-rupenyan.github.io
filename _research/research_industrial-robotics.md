@@ -30,15 +30,9 @@ Industrial robotics research focuses on the development, control, and safe deplo
 
 
 ### Publications
-- Iterative learning control with mismatch compensation for residual vibration suppression in delta robots: M. Wu et al.
-M Wu, A Rupenyan, B Corves, Nonlinear Dynamics, 1-21
-
-- Iterative Tuning of Nonlinear Model Predictive Control for Robotic Manufacturing Tasks
-Deepak Ingole, Valentin Bhend, Shiva Ganesh Murali, Oliver Dobrich, Alisa Rupenyan
-(under review) https://arxiv.org/abs/2512.13170
-
-
-- Differentiable Material Point Method for the Control of Deformable Objects
-Diego Bolliger, Gabriele Fadini, Markus Bambach, Alisa Rupenyan
-(under review) https://arxiv.org/abs/2512.13214
-
+- Iterative Tuning of Nonlinear Model Predictive Control for Robotic Manufacturing Tasks, Deepak Ingole, Valentin Bhend, Shiva Ganesh Murali, Oliver Doebrich, Alisa Rupenyan, IFAC World Congress, 2026, https://arxiv.org/abs/2512.13170
+- Differentiable Material Point Method for the Control of Deformable Objects, Diego Bolliger, Gabriele Fadini, Markus Bambach, Alisa Rupenyan, IFAC World Congress, 2026, https://arxiv.org/abs/2512.13214
+- Optimization-Based Path Planning for Industrial Manipulators: Experimental Validation in Additive Manufacturing, Shiva Ganesh Murali, Valentin Bhend, Deepak D. Ingole, Gabriele Fadini, Alisa Rupenyan (preprint), https://arxiv.org/abs/2611.13983
+- Residual Reinforcement Learning for Visual Servo Control with Zero-Shot Sim-to-Real Transfer, Mahdi Nobar, Alisa Rupenyan, John Lygeros, Jürg Keller (preprint), https://arxiv.org/abs/2611.19318
+- Iterative learning control with mismatch compensation for residual vibration suppression in delta robots, M Wu, A Rupenyan, B Corves, Nonlinear Dynamics 113, 21631-21651, 2025
+- Singularity-Avoidance Control of Robotic Systems with Model Mismatch and Actuator Constraints, M Wu, A Rupenyan, B Corves, European Control Conference (ECC), 2025, pp. 2545-2550
