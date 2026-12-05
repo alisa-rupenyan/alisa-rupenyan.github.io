@@ -119,6 +119,19 @@
 
   .abstract p{font-size:16px;}
 
+  .recap-stats{display:flex; gap:20px; flex-wrap:wrap; margin-bottom:20px;}
+  .recap-stats .stat{
+    background:var(--bg-soft);
+    border:1px solid var(--line);
+    border-radius:10px;
+    padding:16px 28px;
+    text-align:center;
+    min-width:140px;
+  }
+  .recap-stats .num{display:block; font-size:36px; font-weight:600; color:var(--accent-dark); line-height:1.1;}
+  .recap-photo{width:100%; border-radius:10px; border:1px solid var(--line); display:block; margin-top:8px;}
+  .recap-stats .lbl{font-size:13px; color:var(--sub); text-transform:uppercase; letter-spacing:.06em;}
+
   ul.topics{padding-left:20px; margin:0;}
   ul.topics li{margin-bottom:10px; color:#3c4043;}
 
@@ -144,6 +157,16 @@
   .speaker .talk-title{font-size:15px; font-weight:600; color:var(--accent-dark); margin-bottom:6px;}
   .speaker .bio{font-size:14px; color:#3c4043;}
   .speaker .keywords{font-size:12px; color:var(--sub); margin-top:8px; font-style:italic;}
+  .speaker .slides{
+    display:inline-block;
+    margin-top:10px;
+    padding:6px 14px;
+    font-size:13px;
+    font-weight:500;
+    border:1px solid var(--accent);
+    border-radius:16px;
+  }
+  .speaker .slides:hover{background:var(--accent); color:#fff; text-decoration:none;}
 
   .tools-grid{
     display:grid;
@@ -252,6 +275,7 @@
 
 <nav class="toc">
   <div class="wrap">
+    <a href="#recap">Recap</a>
     <a href="#abstract">Abstract</a>
     <a href="#topics">Topics</a>
     <a href="#schedule">Schedule</a>
@@ -262,6 +286,20 @@
     <a href="#organizers">Organizers</a>
   </div>
 </nav>
+
+<section id="recap">
+  <div class="wrap">
+    <h2>Session Recap</h2>
+    <div class="recap-stats">
+      <div class="stat"><span class="num">50</span><span class="lbl">attendees</span></div>
+      <div class="stat"><span class="num">6</span><span class="lbl">presentations</span></div>
+      <div class="stat"><span class="num">9</span><span class="lbl">groups pitched</span></div>
+    </div>
+    <p>The tutorial was attended by 50 people. Six speakers gave presentations, and in the interactive part,
+    9 groups presented entrepreneurial ideas based on their own research and interests.</p>
+    <img class="recap-photo" src="tutotorial.jpeg" alt="Participants at the tutorial session">
+  </div>
+</section>
 
 <section id="abstract">
   <div class="wrap abstract">
@@ -290,7 +328,7 @@
 
 <section id="topics">
   <div class="wrap">
-    <h2>What We Cover</h2>
+    <h2>What We&rsquo;ll Cover</h2>
     <ul class="topics">
       <li>Different entrepreneurial paths: control as a service, startup ventures, applied research</li>
       <li>Entrepreneurial career progression</li>
@@ -309,11 +347,12 @@
     <div class="schedule-block">
       <h4>Part 1 &middot; Global perspectives on entrepreneurship in control</h4>
       <table class="sched">
-        <tr><td class="time">Talk 1</td><td><strong>Laurens Jacobs</strong> &mdash; When control loops leave the lab: reflections from two years into a control engineering service provider</td></tr>
-        <tr><td class="time">Talk 2</td><td><strong>Alejandro Astudillo</strong> &mdash; From paper to product: lessons learned scaling physical intelligence from TRL 1 to TRL 9</td></tr>
-        <tr><td class="time">Talk 3</td><td><strong>Sehoon Oh</strong> &mdash; The control engineering challenge for humanoid profitability: lessons from industrial robotics</td></tr>
-        <tr><td class="time">Talk 4</td><td><strong>Takenori Atsumi</strong> &mdash; Connecting control theory to practice: implementable robust control and a benchmark problem for HDD head-positioning servo control</td></tr>
-        <tr><td class="time">Talk 5</td><td><strong>Efe Balta</strong> &mdash; Robotic 3D printing toolkit: from research toward a product</td></tr>
+        <tr><td class="time">Talk 1</td><td><strong>Alisa Rupenyan</strong> &mdash; How to pitch your idea: beyond the science (good practices to acquire funding for your startup)</td></tr>
+        <tr><td class="time">Talk 2</td><td><strong>Laurens Jakobs</strong> &mdash; When control loops leave the lab: reflections from two years into a control engineering service provider</td></tr>
+        <tr><td class="time">Talk 3</td><td><strong>Alejandro Astudillo</strong> &mdash; From paper to product: lessons learned scaling physical intelligence from TRL 1 to TRL 9</td></tr>
+        <tr><td class="time">Talk 4</td><td><strong>Sehoon Oh</strong> &mdash; The control engineering challenge for humanoid profitability: lessons from industrial robotics</td></tr>
+        <tr><td class="time">Talk 5</td><td><strong>Takenori Atsumi</strong> &mdash; Connecting control theory to practice: implementable robust control and a benchmark problem for HDD head-positioning servo control</td></tr>
+        <tr><td class="time">Talk 6</td><td><strong>Efe Balta</strong> &mdash; Robotic 3D printing toolkit: from research toward a product</td></tr>
       </table>
     </div>
 
@@ -348,7 +387,7 @@
     </div>
 
     <div class="speaker">
-      <div class="name">Laurens Jacobs</div>
+      <div class="name">Laurens Jakobs</div>
       <div class="affil">Nikwist, Leuven, Belgium</div>
       <div class="talk-title">When control loops leave the lab</div>
       <p class="bio">Laurens Jakobs is a control engineer and co-founder at Nikwist, a Leuven-based
@@ -358,6 +397,7 @@
       R&amp;D and engineering teams from SMEs and multinationals across various industries as a
       consultant.</p>
       <div class="keywords">Keywords: industrial applications, control services, control engineering</div>
+      <a class="slides" href="slidesL_Jacobs.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
     </div>
 
     <div class="speaker">
@@ -382,6 +422,7 @@
       and serves as a committee member for IEEE/ASME Transactions on Mechatronics. He earned his PhD
       from the University of Tokyo.</p>
       <div class="keywords">Keywords: robotics, control, humanoids, industrial robotics</div>
+      <a class="slides" href="TutorialS_Oh.pdf" target="_blank" rel="noopener">Slides (PDF)</a>
     </div>
 
     <div class="speaker">
