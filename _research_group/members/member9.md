@@ -14,4 +14,4 @@ education:
     year: 
 ---
 
-[Profile info]()
+[Profile info](https://www.zhaw.ch/en/about-us/person/bhed)
