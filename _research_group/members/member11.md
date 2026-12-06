@@ -3,7 +3,7 @@ title: "Nicolas Castanet"
 excerpt: ""
 collection: research_group
 role: "Postdoc"
-order: 10
+order: 11
 image: 
 interests:
   - "Robotics"
