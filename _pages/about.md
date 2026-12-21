@@ -13,10 +13,10 @@ We test our methods on physical systems. In our lab these are a robotic fibre-wi
 ## Roles and affiliations
 
 - ZHAW Centre for Artificial Intelligence: Rieter Endowed Professor, Head of the [Industrial AI Group](https://www.zhaw.ch/en/engineering/institutes-centres/cai/industrial-ai-rieter-endowed-professorship)
-- IFAC Industry Committee: Executive Member and Chair of the Startup and Entrepreneurship Task Force
-- NCCR Automation: Member of the Knowledge and Technology Transfer Committee
-- IEEE Transactions on Automation Science and Engineering: Associate Editor
-- Control Engineering Practice: Associate Editor
+- [IFAC Industry Committee](https://sites.ifac-control.org/industry/the-ifac-industry-committee-indcom): Executive Member and Chair of the Startup and Entrepreneurship Task Force
+- [NCCR Automation](https://nccr-automation.ch): Member of the Knowledge and Technology Transfer Committee
+- [IEEE Transactions on Automation Science and Engineering](https://www.ieee-ras.org/publications/t-ase/): Associate Editor
+- [Control Engineering Practice](https://www.sciencedirect.com/journal/control-engineering-practice/about/editorial-board): Associate Editor
 - Previously: Group Leader at inspire AG and Senior Scientist at the Automatic Control Laboratory (IfA), ETH Zurich
 
 ## Selected publications
