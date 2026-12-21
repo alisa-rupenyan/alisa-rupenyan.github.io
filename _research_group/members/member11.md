@@ -4,7 +4,7 @@ excerpt: ""
 collection: research_group
 role: "Postdoc"
 order: 11
-image: 
+image: /images/profile_nicolas.png
 interests:
   - "Robotics"
   - "Machine learning and AI"

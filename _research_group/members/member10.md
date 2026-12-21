@@ -4,7 +4,7 @@ excerpt: ""
 collection: research_group
 role: "Research assistant"
 order: 10
-image: 
+image: /images/profile_shiva.png
 interests:
   - "Robotics"
   - "Motion planning"

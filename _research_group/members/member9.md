@@ -4,7 +4,7 @@ excerpt: ""
 collection: research_group
 role: "Research assistant"
 order: 9
-image: 
+image: /images/profile_valentin.png
 interests:
   - "Robotic winding"
   - "Modeling of HVAC systems"
