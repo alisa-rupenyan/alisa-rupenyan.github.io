@@ -36,5 +36,5 @@ The lab at the ZHAW Centre for Artificial Intelligence in Winterthur houses a ro
 ## Projects
 
 - Robotic 3D printing (R3PT), SNSF and Innosuisse Bridge Discovery, with the Automatic Control Laboratory at ETH Zurich and inspire AG
-- NCCR Automation (SNSF): projects on safe learning and control, and chair of the Startup and Entrepreneurship Task Force
+- NCCR Automation (SNSF): projects on safe learning and control
 - DMaaST (Horizon Europe): dynamic production scheduling with European partners

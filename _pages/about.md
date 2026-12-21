@@ -15,6 +15,7 @@ We test our methods on physical systems. In our lab these are a robotic fibre-wi
 - ZHAW Centre for Artificial Intelligence: Rieter Endowed Professor, Head of the Industrial AI Group
 - IFAC Industry Committee: Executive Member and Chair of the Startup and Entrepreneurship Task Force
 - NCCR Automation: Member of the Knowledge and Technology Transfer Committee
+- IEEE Transactions on Automation Science and Engineering: Associate Editor
 - Control Engineering Practice: Associate Editor
 - Previously: Group Leader at inspire AG and Senior Scientist at the Automatic Control Laboratory (IfA), ETH Zurich
 
@@ -23,8 +24,8 @@ We test our methods on physical systems. In our lab these are a robotic fibre-wi
 - [Meta-Learning for Rapid Adaptation in Reference Tracking of Uncertain Nonlinear Systems](https://doi.org/10.1109/TASE.2026.3743958). *IEEE Transactions on Automation Science and Engineering*, 2026. A meta-learned representation adapts to a new target system from only a few data samples, in simulation and in hardware experiments.
 - [Guided Multi-Fidelity Bayesian Optimization for Data-driven Controller Tuning with Digital Twins](https://doi.org/10.1109/LRA.2026.3671557). *IEEE Robotics and Automation Letters*, 2026. Corrected digital twin simulations and real-world measurements combine to tune controllers with few experiments.
 - [Adaptive Bayesian Optimization for High-Precision Motion Systems](https://doi.org/10.1109/TASE.2025.3565776). *IEEE Transactions on Automation Science and Engineering*, 2025. Safe Bayesian optimization tunes low-level controller parameters online, so the controller adapts in real time from data alone.
-- [Safe Time-Varying Optimization based on Gaussian Processes with Spatio-Temporal Kernel](/files/2-TVSAFEOPT_NEURIPS_2024.pdf). *NeurIPS*, 2024 ([slides](/files/2-TVSAFEOPT_NEURIPS_2024_slides.pdf)). Safe Bayesian optimization of unknown, time-varying objectives and constraints.
 - [In-situ controller autotuning by Bayesian optimization for closed-loop feedback control of laser powder bed fusion process](https://www.sciencedirect.com/science/article/pii/S2214860425000053). *Additive Manufacturing*, 2025. Bayesian optimization tunes an in-layer PI controller that modulates laser power on wedge geometries prone to overheating.
+- [Safe Time-Varying Optimization based on Gaussian Processes with Spatio-Temporal Kernel](/files/2-TVSAFEOPT_NEURIPS_2024.pdf). *NeurIPS*, 2024 ([slides](/files/2-TVSAFEOPT_NEURIPS_2024_slides.pdf)). Safe Bayesian optimization of unknown, time-varying objectives and constraints.
 
 [All publications &rarr;](/publications/)
 
