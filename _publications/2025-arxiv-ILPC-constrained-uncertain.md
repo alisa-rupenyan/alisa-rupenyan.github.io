@@ -1,7 +1,7 @@
 ---
 title: 'Iterative Learning Predictive Control for Constrained Uncertain Systems'
 collection: publications
-category: manuscripts
+category: preprints
 permalink: /publication/2025-arxiv-ILPC-constrained-uncertain
 date: 2025-03-25
 venue: 'arXiv preprint arXiv:2503.19446, 2025'

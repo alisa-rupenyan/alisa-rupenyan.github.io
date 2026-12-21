@@ -1,7 +1,7 @@
 ---
 title: 'Optimization-Based Path Planning for Industrial Manipulators: Experimental Validation in Additive Manufacturing'
 collection: publications
-category: manuscripts
+category: preprints
 permalink: /publication/2026-arxiv-path-planning-AM
 date: 2026-11-01
 venue: 'arXiv preprint arXiv:2611.13983, 2026'

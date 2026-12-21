@@ -2,35 +2,35 @@
 layout: archive
 title: "Publications"
 permalink: /publications/
-author_profile: false
+author_profile: true
 ---
-
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can find a full list of my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>. Selected recent publications are featured below.</div>
-{% endif %}
 
 {% include base_path %}
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
+<p>The full list of my articles is on <a href="https://scholar.google.com/citations?user=8jUSNmsAAAAJ&hl=en">Google Scholar</a>.</p>
+
+<h2>Selected publications</h2>
+
+<ul>
+  <li><a href="https://doi.org/10.1109/TASE.2026.3743958">Meta-Learning for Rapid Adaptation in Reference Tracking of Uncertain Nonlinear Systems</a>. <i>IEEE Transactions on Automation Science and Engineering</i>, 2026. A meta-learned representation adapts to a new target system from only a few data samples, in simulation and in hardware experiments.</li>
+  <li><a href="https://doi.org/10.1109/LRA.2026.3671557">Guided Multi-Fidelity Bayesian Optimization for Data-driven Controller Tuning with Digital Twins</a>. <i>IEEE Robotics and Automation Letters</i>, 2026. Corrected digital twin simulations and real-world measurements combine to tune controllers with few experiments.</li>
+  <li><a href="https://doi.org/10.1109/TASE.2025.3565776">Adaptive Bayesian Optimization for High-Precision Motion Systems</a>. <i>IEEE Transactions on Automation Science and Engineering</i>, 2025. Safe Bayesian optimization tunes low-level controller parameters online, so the controller adapts in real time from data alone.</li>
+  <li><a href="https://www.sciencedirect.com/science/article/pii/S2214860425000053">In-situ controller autotuning by Bayesian optimization for closed-loop feedback control of laser powder bed fusion process</a>. <i>Additive Manufacturing</i>, 2025. Bayesian optimization tunes an in-layer PI controller that modulates laser power on wedge geometries prone to overheating.</li>
+  <li><a href="/files/2-TVSAFEOPT_NEURIPS_2024.pdf">Safe Time-Varying Optimization based on Gaussian Processes with Spatio-Temporal Kernel</a>. <i>NeurIPS</i>, 2024 (<a href="/files/2-TVSAFEOPT_NEURIPS_2024_slides.pdf">slides</a>). Safe Bayesian optimization of unknown, time-varying objectives and constraints.</li>
+</ul>
+
+{% assign sections = "manuscripts:Journal articles|conferences:Conference papers|preprints:Preprints|books:Books and book chapters" | split: "|" %}
+{% for section in sections %}
+  {% assign parts = section | split: ":" %}
+  {% assign cat = parts[0] %}
+  {% assign heading = parts[1] %}
+  {% assign title_shown = false %}
   {% for post in site.publications reversed %}
+    {% if post.category != cat %}{% continue %}{% endif %}
+    {% unless title_shown %}
+      <h2>{{ heading }}</h2><hr />
+      {% assign title_shown = true %}
+    {% endunless %}
     {% include archive-single.html %}
   {% endfor %}
-{% endif %}
-
-
-
+{% endfor %}

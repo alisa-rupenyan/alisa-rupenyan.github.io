@@ -1,18 +1,45 @@
 ---
 layout: archive
-title: "Talks and presentations"
+title: "Talks and Service"
 permalink: /talks/
-author_profile: false
+author_profile: true
 ---
 
-Notable talks, workshops, panel presentation and keynotes, with a focus on international events
+{% include base_path %}
 
-{% if site.talkmap_link == true %}
-
-<p style="text-decoration:underline;"><a href="/talkmap.html">See a map of all the places I've given a talk!</a></p>
-
-{% endif %}
+<h2>Keynotes and plenary talks</h2>
 
 {% for post in site.talks reversed %}
-  {% include archive-single-talk.html %}
+  {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" %}
+    {% include archive-single-talk.html %}
+  {% endif %}
 {% endfor %}
+
+<h2>Organised sessions, panels, and juries</h2>
+
+{% for post in site.talks reversed %}
+  {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" %}
+  {% elsif post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" %}
+    {% include archive-single-talk.html %}
+  {% endif %}
+{% endfor %}
+
+<h2>Conference and invited talks</h2>
+
+{% for post in site.talks reversed %}
+  {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" or post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" %}
+  {% else %}
+    {% include archive-single-talk.html %}
+  {% endif %}
+{% endfor %}
+
+<h2>Service</h2>
+
+<ul>
+  <li>Associate Editor, Control Engineering Practice (IFAC)</li>
+  <li>Executive Member, IFAC Industry Committee</li>
+  <li>Chair, Startup and Entrepreneurship Task Force, IFAC Industry Committee</li>
+  <li>Member, Knowledge and Technology Transfer Committee, NCCR Automation</li>
+  <li>Member, IEEE CSS Technical Committee on Manufacturing Automation and Robotic Control (MARC)</li>
+  <li>Member, IEEE CSS Technical Committee on Process Control</li>
+</ul>
