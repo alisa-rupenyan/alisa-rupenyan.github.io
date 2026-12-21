@@ -12,7 +12,7 @@ We test our methods on physical systems. In our lab these are a robotic fibre-wi
 
 ## Roles and affiliations
 
-- ZHAW Centre for Artificial Intelligence: Rieter Endowed Professor, Head of the Industrial AI Group
+- ZHAW Centre for Artificial Intelligence: Rieter Endowed Professor, Head of the [Industrial AI Group](https://www.zhaw.ch/en/engineering/institutes-centres/cai/industrial-ai-rieter-endowed-professorship)
 - IFAC Industry Committee: Executive Member and Chair of the Startup and Entrepreneurship Task Force
 - NCCR Automation: Member of the Knowledge and Technology Transfer Committee
 - IEEE Transactions on Automation Science and Engineering: Associate Editor
