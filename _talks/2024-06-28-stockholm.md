@@ -8,4 +8,4 @@ date: 2024-06-28
 location: "Stockholm, Sweden"
 ---
 
- During the [this pre-ECC workshop](https://sites.google.com/view/bo2control) I presented several Bayesian optimization algorithms, suitable for optimization in manufacturing, bacause they can handle unknown safety constraints, and they can ensure continuous optimization (thus taking into account process drifts). 
+During [this pre-ECC workshop](https://sites.google.com/view/bo2control) I presented several Bayesian optimization algorithms suitable for optimization in manufacturing, because they handle unknown safety constraints and support continuous optimization, which takes process drifts into account.

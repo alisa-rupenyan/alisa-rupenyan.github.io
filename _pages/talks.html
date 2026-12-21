@@ -19,7 +19,7 @@ author_profile: true
 
 {% for post in site.talks reversed %}
   {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" %}
-  {% elsif post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" %}
+  {% elsif post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" or post.title contains "Tutorial" or post.title contains "organiser" %}
     {% include archive-single-talk.html %}
   {% endif %}
 {% endfor %}
@@ -27,7 +27,7 @@ author_profile: true
 <h2>Conference and invited talks</h2>
 
 {% for post in site.talks reversed %}
-  {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" or post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" %}
+  {% if post.title contains "Keynote" or post.title contains "Plenary" or post.type contains "Keynote" or post.type contains "Plenary" or post.title contains "Panel" or post.title contains "Workshop" or post.title contains "Forum" or post.title contains "Jury" or post.title contains "Tutorial" or post.title contains "organiser" %}
   {% else %}
     {% include archive-single-talk.html %}
   {% endif %}

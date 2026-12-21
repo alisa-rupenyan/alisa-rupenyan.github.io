@@ -27,9 +27,9 @@ author:
   pronouns         : "she/her"  
   bio              : "Rieter Endowed Professor of Industrial AI | Head of Industrial AI Group, ZHAW"
   location         : "Zurich / Winterthur"
-  employer         : "Zurich University for Applied Sciences"
+  employer         : "Zurich University of Applied Sciences"
   uri              : # URL
-  email            : "alisa.rupenyan@ezhaw.ch" 
+  email            : "alisa.rupenyan&#64;zhaw&#46;ch" 
 
   # Academic websites
   arxiv            : "https://arxiv.org/search/?searchtype=author&query=Rupenyan%2C+A"
@@ -50,7 +50,6 @@ author:
   stackoverflow    : # User number or user number and name (i.e., use "1" or "1/jeff-atwood")    
 
   # Social media
-  bluesky          : "bsky.app" # Replace this with you Bluesky username
   facebook         : # Username
   flickr           : # Username
   foursquare       : # Username
